@@ -92,4 +92,18 @@ print(sum)
 #multiplication table of user entered number
 n = int(input())
 for i in range(1,11):
-    print(i*n)
+    print(i,"x",n,"=",n*i)
+
+#average of n numbers
+n = int(input())
+sum = 0
+for i in range(1,n+1):
+    sum += i
+print(sum//n) 
+
+#sum of numbers divisible by 5
+sum = 0
+for i in range(5,101,5):
+    sum += i
+print(sum)
+    

@@ -75,3 +75,21 @@ for i in range(2,n+1,2):
     sum += i
 print(sum)
 
+#product of n numbers
+n = int(input())
+product = 1
+for i in range(1,n+1,1):
+    product *= i
+print(product)
+
+#sum of squares of n numbers
+n = int(input())
+sum = 0
+for i in range(1,n+1):
+    sum += (i**2)
+print(sum)
+
+#multiplication table of user entered number
+n = int(input())
+for i in range(1,11):
+    print(i*n)

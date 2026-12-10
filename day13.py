@@ -98,7 +98,36 @@ while i <= 5:
         print("Phone locked")
     i += 1
 
-
+#shopping bill
+bill = 0
+while True:
+    p_price = int(input())
+    if p_price != 0:
+        bill += p_price
+    else:
+        break
+print(bill)
+        
+#simple calculator
+a = int(input("Enter 1st number: "))
+b = int(input("Enter 2nd number: "))
+op = input("Enter operator: ")
+while True:
+    if op == '+':
+        print(a,'+',b,'=',a+b)
+        break
+    elif op == '-':
+            print(a,'-',b,'=',a-b)
+            break
+    elif op == '*' and a!=0 and b!=0:
+            print(a,'*',b,'=',a*b)
+            break
+    elif op == '/' and a!=0 and b!=0:
+            print(a,'/',b,'=',a/b)
+            break
+    else:
+        print("Enter proper values")
+        break 
 
 
 

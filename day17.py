@@ -82,3 +82,108 @@ for i in s:
     if i not in s1:
         s1 = s1 + i
 print(s1) 
+
+
+
+'''problems'''
+students = ['ravi','priya','arjun','sneha','kiran']
+marks = [85,90,75,90,65]
+products = ["laptop","Mouse","Keyboard","Monitor"]
+numbers = [10,20,30,40,50]
+
+#q1
+students.append("Rahul")
+print(students)
+
+#q2
+students.extend(['sanjay','sampath','charan'])
+print(students)
+
+#q3
+students.insert(2,"divya")
+print(students)
+
+#q4
+products.insert(3,"printer")
+print(products)
+
+#q5
+students.remove("arjun")
+print(students)
+
+#q6
+students.pop()
+print(students)
+
+#q7
+students.pop(1)
+print(students)
+
+#q8
+products.clear()
+print(products)
+
+#q9
+print(len(students))
+
+#q10
+print(len(products))
+
+#q11
+print(marks.count(90))
+
+#q12
+print(numbers.count(20))
+
+#q13
+numbers.append(60)
+print(numbers)
+
+#q14
+numbers.remove(30)
+print(numbers)
+
+#q15
+cart = ['Mobile','Laptop','Mobile','Tablet','Mobile']
+print(cart.count('Mobile'))
+
+#q16
+ID = [101,102,103,102,104,102]
+print(ID.count(102))
+
+
+#q17
+student = ["Ravi","Priya","Ravi","Arjun","Ravi"]
+while "Ravi" in student:
+    student.remove("Ravi")
+print(student)
+
+
+#q18
+cart = []
+cart.append("Mobile")
+print("Total items:",len(cart))
+cart.append("Laptop")
+print("Total items:",len(cart))
+cart.append("Watch")
+print("Total items:",len(cart))
+cart.append("Headphones")
+print("Total items:",len(cart))
+cart.append("CPU")
+print("Total items:",len(cart))
+
+
+#q19
+employees = [101,102,103,104,105,106]
+if 105 in employees:
+    employees.remove(105)
+print(employees)
+
+
+#q20
+products = ["laptop","Mouse","Keyboard","Monitor"]
+products.append("Keyboard")
+products.append("Keyboard")
+products.remove("Watch")
+print("Available products",products)
+print("Total products",len(products))

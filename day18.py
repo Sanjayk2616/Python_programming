@@ -92,3 +92,22 @@ for i in s:
     if i != " ":
         p += i
 print(p)
+
+#q12
+s = input()
+l = s.split()
+print(len(l))
+
+#q13
+s = input()
+for i in s:
+    print(i,count(i))
+
+#q14
+s = input()
+l = s.split()
+for i in l:
+    max = ''
+    if len(i) >= len(max):
+        max = i
+print(max)

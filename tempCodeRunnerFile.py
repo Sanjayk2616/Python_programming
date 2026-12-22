@@ -1,14 +1,4 @@
-s = {1,2,3,'hi',1,0,True,2.345,False}
-print(s)
-s.add(12)
-print(s)
-s.update([20,34,56,23,45,65])
-print(s)
-s.discard(20)
-print(s)
-s.remove(20)
-print(s)
-s.pop()
-print(s)
-s.clear()
-print(s)
+# create a dictionary containing 5 students names as keys and their marks as values display the total number of entries
+d = {'sanjay':85,'sampath':65,'bhuvan':50,'havish':100,'raju':48}
+print(d)
+print(len(d))

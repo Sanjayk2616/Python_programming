@@ -1,6 +1,14 @@
-while True:
-    marks = int(input())
-    if marks == -1:
-        break
-    else:
-        print(marks)
+s = {1,2,3,'hi',1,0,True,2.345,False}
+print(s)
+s.add(12)
+print(s)
+s.update([20,34,56,23,45,65])
+print(s)
+s.discard(20)
+print(s)
+s.remove(20)
+print(s)
+s.pop()
+print(s)
+s.clear()
+print(s)

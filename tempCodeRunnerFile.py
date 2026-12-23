@@ -1,5 +1,3 @@
-m = {'oneplus':25000 , 'realme':40000 , 'redmi':30000 , 'samsung':45000 , 'apple':75000}
-print(m)
-m.pop('oneplus')
-print(m)
-print(m['oneplus'])
+d = {'c1':1234567890 , 'c2':1357924680 , 'c3':1237894560 , 'c4':1256893470 , 'c5':9087654321 }
+d['c1'] = 6789012345
+print(d)

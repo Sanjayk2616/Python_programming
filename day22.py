@@ -55,6 +55,15 @@ if bill > 2000:
 else:
     print(bill) 
     
-# wap to check a number is perfect square or not
+# wap to check a number is perfect square or not 014659
+n = int(input())
+s = n%10
+if str(s) in '014569':
+    print("It is a perfect number")
+else:
+    print("It is not perfect")
+
 # wap to check the number is strong number or not
+n = int(input())
+
 # wap to check the number is automorphic number or not

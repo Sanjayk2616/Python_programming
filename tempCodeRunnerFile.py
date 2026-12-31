@@ -1,3 +1,13 @@
-def details(name,course,**kwargs):
-    print(f"my name is {name} and my course is {course} and My personal details: {kwargs}")
-details("sanjay" ,"python" , place = "Vizag" , marks ="90" , rank=5)
+#take a list find the sum,average,min,max of all the elements in the list
+l = list(map(int,input().split()))
+l.sort()
+k = len(l)
+def op():
+    sum = 0
+    for i in l:
+        sum += i
+    print("sum is",sum)
+    print("Avg is",sum/k)
+    print("maximum is ",l[-1])
+    print("minimum is ",l[0])
+op()
